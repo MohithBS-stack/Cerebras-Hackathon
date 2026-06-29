@@ -1,0 +1,19 @@
+# Environment variables (SECURITY RISK - NEVER COMMIT)
+.env
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache and byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE and OS settings
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
